@@ -70,11 +70,28 @@ I'm currently building a collection of practical projects covering different are
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iNihadA1&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=iNihadA1&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent"
+    height="165"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=iNihadA1&layout=compact&hide_border=true&theme=transparent"
+    height="165"
+    alt="Most used programming languages"
+  />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iNihadA1&layout=compact&hide_border=true&theme=transparent)
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=iNihadA1&theme=github-compact&hide_border=true"
+    width="100%"
+    alt="GitHub contribution activity"
+  />
+</p>
 
 ---
 
