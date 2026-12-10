@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="./nihad_abdullah_github_banner.png"
+       width="100%"
+       alt="Nihad Abdullah - Data Scientist and ML Engineer">
+</p>
+
+
 # Hi, I'm Nihad Abdullah 👋
 
 ### Data Scientist | Machine Learning Engineer
